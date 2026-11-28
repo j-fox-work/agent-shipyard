@@ -1,6 +1,4 @@
-# Agent Shipyard
-
-![Agent Shipyard logo](assets/logo.png)
+<h1><img src="assets/brand-lockup.png" width="640" alt="Agent Shipyard. Approval and release controls for AI-assisted development."></h1>
 
 **Build, orchestrate, validate and ship with AI agents.**
 
