@@ -2,6 +2,10 @@
 
 [Return to overview](../README.md)
 
+## Verified public launch
+
+The [public launch](https://github.com/j-fox-work/agent-shipyard/commit/c2fe7496900e0cc9033f5949bb5619a157a80d37) received separate nonauthor AI review and passed its [exact-revision GitHub Actions run](https://github.com/j-fox-work/agent-shipyard/actions/runs/46164404475). GitHub ran all 13 fixture tests and verified one simulated effect without a resend. See the [releases](https://github.com/j-fox-work/agent-shipyard/releases) for later revision-specific evidence. The logo and preview were AI-generated for this project, and the replay visualization reproduces the executable's actual output.
+
 ## Original illustrative candidate and retained evidence
 
 | Check | Observed status |

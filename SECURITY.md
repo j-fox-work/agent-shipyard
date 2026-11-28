@@ -4,6 +4,6 @@ This portfolio is a synthetic reference replay, not a production authorization s
 
 ## Reporting concerns
 
-Report nonsensitive defects through repository issues. For a sensitive finding, use private vulnerability reporting if it is available for this repository, or arrange a private channel with the maintainer before providing details. Do not post credentials, personal information or confidential logs in public issues.
+Report nonsensitive defects through repository issues. For a sensitive finding, open [Security Advisories](https://github.com/j-fox-work/agent-shipyard/security/advisories) and select **Report a vulnerability**. If that option is unavailable, arrange a private channel with the maintainer before providing details. Do not post credentials, personal information or confidential logs in public issues.
 
 Review the exact candidate and its history for credentials, private identifiers and sensitive content before publication. The [MIT License](LICENSE) covers this isolated portfolio. It does not confer rights to any separate private system or excluded materials.

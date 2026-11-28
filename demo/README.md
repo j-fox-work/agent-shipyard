@@ -9,6 +9,8 @@ node demo/run.mjs
 node --test tests/replay.test.mjs
 ```
 
+[View the visual demonstration](../assets/replay.png) or read the [actual terminal trace](trace.txt).
+
 The scenario is a synthetic reconciliation exception. Simulated approval binds task, target, action and time window. A reviewer distinct from the simulated authors must accept the exact candidate without open findings. One effect intent is reserved; the replay issues a single fake ledger effect, loses acknowledgment, restores the checkpoint, blocks reissue and verifies the same simulated receipt.
 
 | Checkpoint | Expected state | Fake effects |

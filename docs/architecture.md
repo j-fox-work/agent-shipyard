@@ -6,18 +6,20 @@ A human product owner defines the outcome, constraints and consequential approva
 
 ```mermaid
 flowchart TD
-    O[Product owner: value and approval] --> C[Coordinator: scope and readiness]
-    C --> D[Developer: tested candidate]
-    D --> Q{Independent QA}
-    Q -->|Changes required| D
-    Q -->|Exact candidate accepted| A{Authorized endpoint}
-    A -->|Source only| S[Record accepted source]
-    A -->|Release authorized| R[Guarded release and native verification]
-    R --> U[Product and operational evidence]
-    C -->|Missing prerequisite| H[Hold affected scope]
-    R -->|Unknown effect| H
-    H --> K[Reconcile the same identity before continuation]
+    O["Owner approval"] --> C["Scope and readiness"]
+    C --> D["Build and test"]
+    D --> Q{"Independent QA"}
+    Q -->|Findings| D
+    Q -->|Accepted revision| A{"Approved endpoint"}
+    A -->|Source only| S["Record source acceptance"]
+    A -->|Release authorized| R["Release and verify"]
+    R -->|Verified| U["Record observed outcome"]
+    C -->|Missing prerequisite| H["Hold affected work"]
+    R -->|Uncertain effect| H
+    H --> K["Reconcile the original effect"]
 ```
+
+Review findings return to the author. Approval limits the endpoint. If a provider effect is uncertain, stop further writes and verify the original effect before resuming.
 
 The historical private work combines procedural coordination, a nonproduction session-controller prototype and separate project-owned delivery infrastructure. Its controller advances eligibility and uses revision-checked state; it does not provide a universal installed worker driver. Demonstrated modes include continuing through a finite set of preapproved tasks, stopping at a milestone and stopping after one accepted improvement. The historical case studies distinguish actual delegated execution from an installed feature.
 

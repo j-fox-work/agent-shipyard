@@ -1,0 +1,10 @@
+Synthetic exception workflow — no real financial effect
+submit       REVIEW     revision=1 effects=0
+review       CHANGES    revision=2 effects=0
+submit       REVIEW     revision=3 effects=0
+review       ACCEPTED   revision=4 effects=0
+reserve      RESERVED   revision=5 effects=0
+lost ack     UNKNOWN    revision=7 effects=1
+retry blocked: INVALID_PHASE; effects=1
+reconcile    VERIFIED   revision=8 effects=1
+Final: VERIFIED; one simulated effect; no resend.
