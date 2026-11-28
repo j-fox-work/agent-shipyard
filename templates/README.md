@@ -1,6 +1,6 @@
 # Copy-ready delivery templates
 
-Copy these records to where your team already tracks work. Replace bracketed fields and mark unknown facts explicitly. Assign a person or role with actual authority to each consequential decision.
+Copy these records to where your team already tracks work. Fill in the labeled fields and mark unknown facts explicitly. Assign a person or role with actual authority to each consequential decision.
 
 | When | Template |
 | --- | --- |
