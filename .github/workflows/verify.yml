@@ -1,0 +1,33 @@
+name: Verify portfolio
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22.16.0'
+          package-manager-cache: false
+      - name: Check exact revision and runtime
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(node --version)" = 'v22.16.0'
+      - name: Verify fixture contract
+        run: node --test tests/replay.test.mjs
+      - name: Run synthetic replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          output="$(node demo/run.mjs)"
+          printf '%s\n' "$output"
+          grep -Fx 'retry blocked: INVALID_PHASE; effects=1' <<< "$output"
+          grep -E '^reconcile +VERIFIED +revision=[0-9]+ effects=1$' <<< "$output"
+          grep -Fx 'Final: VERIFIED; one simulated effect; no resend.' <<< "$output"
