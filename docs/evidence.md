@@ -2,19 +2,19 @@
 
 [Return to overview](../README.md)
 
-## This candidate
+## Original illustrative candidate and retained evidence
 
 | Check | Observed status |
 | --- | --- |
-| Runtime | Hosted isolated sandbox, Node.js v22.16.0 |
+| Author verification runtime | Hosted isolated sandbox, Node.js v22.16.0 |
 | `node --test tests/replay.test.mjs` | 13/13 tests passed, exit 0 |
 | `node demo/run.mjs` | VERIFIED; one simulated effect, retry blocked, no resend; exit 0 |
 | Inputs and effects | Synthetic, in memory; no external model or network calls |
-| Independent candidate review | Pending; author verification only |
-| GitHub CI | Pending; no workflow run claimed |
-| License, IP and full publication clearance | Pending |
+| Separate private-use review | Passed for the original 11-file candidate; hosted GitHub readback, Node.js v24.22.3, 13/13 tests and demo |
+| GitHub CI | Assess the actual Actions run for the release revision; prior hosted tests are not CI |
+| License and rights | MIT for this isolated portfolio; owner confirmed release rights. Final release attestation is separate |
 
-The initial 11 deterministic cases were written before the replay implementation. Author review then strengthened active-checkpoint restoration to hold automatically; added coverage for direct restart refusal, stale-snapshot deduplication in the shared fake ledger and input checkpoint preservation. The final suite comprises 13 tests. Identity/time variations were predefined by the author, not a blind independent holdout. These results apply only to this exact illustrative candidate.
+The initial 11 deterministic cases were written before the replay implementation. Author review then strengthened active-checkpoint restoration to hold automatically; added coverage for direct restart refusal, stale-snapshot deduplication in the shared fake ledger and input checkpoint preservation. The final suite comprises 13 tests. Identity/time variations were predefined by the author, not a blind independent holdout. These historical results apply to the original illustrative source and tests, not to a general production controller. The release preparation preserves those executable files and tests byte for byte.
 
 ## Historical evidence
 
@@ -22,4 +22,4 @@ The case studies report separate historical observations from an actual delegate
 
 ## Release
 
-This is a private review candidate. The final repository must have clean history, an approved license, a verified exact commit, independently reviewed documentation/code and actual CI results before public release is considered. No automatic workflow is enabled in this staged file set. The planned CI is a bounded, existing-allowance GitHub check running the documented Node commands; authorization and actual execution remain separate.
+Release acceptance requires reviewed content and history, a specific candidate commit, actual CI evidence and a separate publication decision. The CI design uses manual invocation and the documented Node commands, with no automatic push, pull request or scheduled triggers. Judge CI from the provider run tied to the exact commit, not from the historical tests above. A passing fixture replay does not establish authenticated or durable recovery, general model quality or cost savings.

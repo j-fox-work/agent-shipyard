@@ -1,6 +1,6 @@
 # Enterprise AI Control Plane
 
-**A personal professional portfolio | Private review candidate**
+**An independent professional portfolio | Enterprise AI delivery and governance**
 
 A reference architecture for governing AI-assisted software delivery: finite human authorization, independently verified changes, recoverable execution and evidence of what actually reached acceptance.
 
@@ -28,10 +28,11 @@ The demonstration submits a synthetic exception task, records a simulated nonaut
 | [Case studies](docs/case-studies.md) | Historical AI-assisted product delivery and bounded agent execution |
 | [Workflow replay](demo/README.md) | Reproduction steps, expected states and limitations |
 | [Evidence and release status](docs/evidence.md) | Actual candidate checks versus historical proof |
-| [Security boundaries](SECURITY.md) | Fixture limitations and publication prerequisites |
+| [Security boundaries](SECURITY.md) | Fixture limitations and responsible reporting |
+| [MIT License](LICENSE) | Reuse terms for this portfolio |
 
 ## Product ownership and AI assistance
 
-My contribution is product direction, scope and acceptance design, risk and approval decisions, prioritization and review of delivered outcomes. AI-assisted implementation and actual separate AI review are identified as such in the historical cases. The portfolio replay was AI-authored and author-tested; independent review of this exact candidate is pending.
+My contribution is product direction, scope and acceptance design, risk and approval decisions, prioritization and review of delivered outcomes. AI-assisted implementation and actual separate AI review are identified as such in the historical cases. The illustrative replay was AI-authored. The original candidate was author-tested and subsequently reviewed by a separate AI reviewer for private portfolio use. This evidence is distinct from final release approval.
 
-This repository is a private candidate. A license decision, independent review, repository CI and publication clearance are pending. No public release is authorized by this document.
+The portfolio is licensed under the [MIT License](LICENSE). The license applies to the material in this repository, not to any separate private system, source history, employer assets or excluded data. The historical evidence and fixture tests do not establish production safety or unrestricted agent autonomy. See [verification evidence](docs/evidence.md) for the scope of the checks.

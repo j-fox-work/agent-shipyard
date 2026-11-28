@@ -2,7 +2,7 @@
 
 [Return to overview](../README.md)
 
-These independently developed personal technology examples are not employer experience. Counts below are historical private-evidence-backed draft claims, not results reproduced by the public fixture. External publication requires review of the exact sanitized claims.
+These independently developed personal technology examples are not employer experience. Counts below are historical observations supported by retained private evidence, not results reproduced by the public fixture. The exact sanitized claims require separate release review.
 
 ## 1. AI-assisted product delivery and trustworthy freshness
 
